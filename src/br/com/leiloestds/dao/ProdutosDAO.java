@@ -115,7 +115,7 @@ public class ProdutosDAO {
     } catch (Exception e) {
         JOptionPane.showMessageDialog(null, "Erro ao listar vendidos: " + e.getMessage());
     }
-
+    
     return lista;
 }
 }
